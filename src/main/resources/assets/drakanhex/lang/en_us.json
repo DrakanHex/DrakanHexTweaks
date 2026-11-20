@@ -1,0 +1,13 @@
+{
+  "itemGroup.drakanhex": "Example Mod Tab",
+  "block.drakanhex.example_block": "Example Block",
+  "item.drakanhex.example_item": "Example Item",
+
+  "drakanhex.configuration.title": "Drakan Hex Tweaks Configs",
+  "drakanhex.configuration.section.drakanhex.common.toml": "Drakan Hex Tweaks Configs",
+  "drakanhex.configuration.section.drakanhex.common.toml.title": "Drakan Hex Tweaks Configs",
+  "drakanhex.configuration.items": "Item List",
+  "drakanhex.configuration.logDirtBlock": "Log Dirt Block",
+  "drakanhex.configuration.magicNumberIntroduction": "Magic Number Text",
+  "drakanhex.configuration.magicNumber": "Magic Number"
+}
