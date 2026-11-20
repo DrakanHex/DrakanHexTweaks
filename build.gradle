@@ -19,6 +19,21 @@ sourceSets.main.resources {
 }
 
 repositories {
+    maven {
+        name = 'Kotlin for Forge'
+        url = 'https://thedarkcolour.github.io/KotlinForForge/'
+        content {
+            includeGroup('thedarkcolour')
+        }
+    }
+    //Patchouli, Inline, Paucal
+    maven { url 'https://maven.blamejared.com' }
+    //Cloth config
+    maven { url "https://maven.shedaniel.me/" }
+    //Caelus
+    maven { url "https://maven.theillusivec4.top/" }
+    //Architectury
+    maven { url "https://maven.architectury.dev/" }
 }
 
 base {
@@ -63,7 +78,13 @@ configurations {
 dependencies {
     implementation "net.neoforged:neoforge:${neo_version}"
 
-    implementation(files("libs/hexcasting-neoforge-1.21.1-0.12.0-devel-pre-68.jar"))
+    implementation files("libs/hexcasting-neoforge-1.21.1-0.12.0-devel-pre-68.jar")
+    runtimeOnly "dev.architectury:architectury-neoforge:13.0.12"
+    runtimeOnly "at.petra-k:paucal:0.7.1-pre-27+1.21.1-neoforge"
+    runtimeOnly "thedarkcolour:kotlinforforge-neoforge:5.13.0"
+    runtimeOnly "vazkii.patchouli:Patchouli:1.21.1-94-NEOFORGE-SNAPSHOT"
+    runtimeOnly "com.samsthenerd.inline:inline-neoforge:1.21.1-1.2.2-74" //Note: includes Cloth Config
+    runtimeOnly "com.illusivesoulworks.caelus:caelus-neoforge:7.0.1+1.21.1"
 }
 
 
