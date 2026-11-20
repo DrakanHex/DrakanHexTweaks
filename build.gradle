@@ -63,6 +63,7 @@ configurations {
 dependencies {
     implementation "net.neoforged:neoforge:${neo_version}"
 
+    implementation(files("libs/hexcasting-neoforge-1.21.1-0.12.0-devel-pre-68.jar"))
 }
 
 
