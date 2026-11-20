@@ -15,13 +15,14 @@ import static alexyzer.drakanhex.tweaks.DrakanHexTweaks.*;
 @Mod(MODID)
 @EventBusSubscriber(modid = MODID)
 public class DrakanHexTweaks {
-    public static final String MODID = "drakanhex";
+    public static final String MODID = "drakanhex_tweaks";
+    public static final String NAMESPACE = "drakanhex";
     public static final Logger LOGGER = LogUtils.getLogger();
 
     @SubscribeEvent
     public static void onRegister(RegisterEvent event) {
         event.register(HexRegistries.BRAINSWEEPEE_INGREDIENT, helper -> {
-            helper.register(ResourceLocation.fromNamespaceAndPath(MODID, "item_type"), ItemIngredient.TYPE);
+            helper.register(ResourceLocation.fromNamespaceAndPath(NAMESPACE, "item_type"), ItemIngredient.TYPE);
         });
     }
 }
